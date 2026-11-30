@@ -79,7 +79,7 @@ params:
   images:
     - "/images/og-default.avif"
   favicon:
-    svg: "/favicon.svg?v=2"
+    png: "/favicon.png?v=3"
   author:
     name: "Jin Saeki Ko"
     title: "Microbiology undergraduate 🦠"
