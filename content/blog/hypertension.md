@@ -2,7 +2,10 @@
 title: "Intro to RAAS"
 date: "2026-11-14"
 type: posts
+categories:
+    - "hypertension"
 ---
+This series covers blood pressure regulation, renal sodium handling, vascular resistance, sympathetic activity, and the multifarious causes of hypertension.
 
 Ultimately, angiotensin II[^numerals] and aldosterone are the main renin–angiotensin–aldosterone system (RAAS) effectors. Angiotensin II is produced during the proteolytic cascade beginning with the cleavage of angiotensinogen by the protease renin[^renin], generating angiotensin I, which is a decapeptide (10 AA peptide). This cleavage step is also the rate-limiting step of the cascade. The next step involves the removal of 2 AA by angiotensin-converting enzyme (ACE) to produce the octapeptide angiotensin II. Angiotensin II subsequently triggers the secretion of aldosterone from the zona glomerulosa, the outermost layer of the adrenal cortex. Aldosterone has both genomic (binding to the intracellular mineralocorticoid receptor and subsequent translocation of the receptor–hormone complex to the nucleus) and nongenomic effects (including signaling pathways involving IP3 production and protein kinase C activation)[^raas].
 
